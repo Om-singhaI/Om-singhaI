@@ -4,7 +4,7 @@
   "companies": [
     {
       "company": "Microsoft",
-      "total": 24,
+      "total": 25,
       "repos": [
         {
           "repo": "microsoft/kiota",
@@ -19,7 +19,7 @@
         {
           "repo": "microsoft/typespec",
           "name": "typespec",
-          "count": 3
+          "count": 4
         },
         {
           "repo": "Azure/azure-sdk-for-js",
