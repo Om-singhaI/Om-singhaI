@@ -4,7 +4,7 @@
   "companies": [
     {
       "company": "Microsoft",
-      "total": 25,
+      "total": 26,
       "repos": [
         {
           "repo": "microsoft/kiota",
@@ -12,13 +12,13 @@
           "count": 7
         },
         {
-          "repo": "microsoft/debugpy",
-          "name": "debugpy",
-          "count": 4
-        },
-        {
           "repo": "microsoft/typespec",
           "name": "typespec",
+          "count": 5
+        },
+        {
+          "repo": "microsoft/debugpy",
+          "name": "debugpy",
           "count": 4
         },
         {
