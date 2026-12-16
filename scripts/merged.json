@@ -4,7 +4,7 @@
   "companies": [
     {
       "company": "Microsoft",
-      "total": 26,
+      "total": 27,
       "repos": [
         {
           "repo": "microsoft/kiota",
@@ -22,13 +22,13 @@
           "count": 4
         },
         {
-          "repo": "Azure/azure-sdk-for-js",
-          "name": "azure-sdk-for-js",
-          "count": 2
-        },
-        {
           "repo": "microsoft/mssql-python",
           "name": "mssql-python",
+          "count": 3
+        },
+        {
+          "repo": "Azure/azure-sdk-for-js",
+          "name": "azure-sdk-for-js",
           "count": 2
         },
         {
